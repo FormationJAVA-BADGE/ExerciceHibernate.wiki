@@ -6,7 +6,7 @@ Pour utiliser Hibernate avec Maven, il suffit d’ajouter la dépendance dans le
 
 L’accès à la base de données se fait à travers une Session, obtenue via une SessionFactory, une fabrique d’instances conforme au design pattern Factory. La SessionFactory se configure avec le fichier hibernate.cfg.xml ou hibernate.properties pour Hibernate 6. Une fois la Session créée, elle permet d’exécuter des opérations CRUD via des méthodes telles que save(), update() ou delete().
 
-Une \emph{SessionFactory} maintient les entités, leurs attributs, les relations et tout le mapping vers la base de données. Il doit exister qu'une seule instance de _SessionFactory_ dans tout le programme.
+Une _SessionFactory_ maintient les entités, leurs attributs, les relations et tout le mapping vers la base de données. Il doit exister qu'une seule instance de _SessionFactory_ dans tout le programme.
 
 Une _Session_ représente la persistance elle-même. Elle doit donc être ouverte avant chaque requête et fermée après la fin de la requête.
 
